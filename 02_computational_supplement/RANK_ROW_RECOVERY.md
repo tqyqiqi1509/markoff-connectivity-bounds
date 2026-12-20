@@ -6,7 +6,7 @@ coefficient rows. Original matrix and certificate files remain byte-for-byte
 unchanged. Historical raw filenames and SHA-256 values identify historical
 files; they are not the names or hashes of the newly serialized rows.
 
-Run from `02_论文计算补充` after obtaining its six original data volumes:
+Run from `02_computational_supplement` after obtaining its six original data volumes:
 
 ```
 python tools/recover_rank_rows.py --output /absolute/path/to/new/recovered_rows

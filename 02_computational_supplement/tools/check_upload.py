@@ -1,7 +1,7 @@
 """Check the exact upload file set, digests and theorem-support indexes."""
 from pathlib import Path
 import json,hashlib,itertools,csv
-root=Path(__file__).resolve().parents[2];support=root/'02_论文计算补充'
+root=Path(__file__).resolve().parents[2];support=root/'02_computational_supplement'
 def sha(p):
  h=hashlib.sha256()
  with p.open('rb') as f:
@@ -12,7 +12,7 @@ actual={p.relative_to(root).as_posix() for p in root.rglob('*') if p.is_file() a
 assert actual==expected,{'unexpected':sorted(actual-expected),'missing':sorted(expected-actual)}
 for x in files:
  p=root/x['path'];assert p.resolve().is_relative_to(root) and p.stat().st_size==x['bytes'] and sha(p)==x['sha256'],x['path']
-archives=json.loads((root/'01_五轮总材料/ARCHIVES.json').read_text());assert len(archives)==21 and len({x['round'] for x in archives})==5
+archives=json.loads((root/'01_archived_research_rounds/ARCHIVES.json').read_text());assert len(archives)==21 and len({x['round'] for x in archives})==5
 assert meta['manuscript_pdf_sha256']==json.loads((support/'THEOREM_INPUTS.json').read_text())['manuscript_pdf_sha256']
 rows=json.loads((support/'INPUTS.json').read_text());objects=json.loads((support/'OBJECTS.json').read_text());assert {x['sha256'] for x in rows}==set(objects)
 g=json.loads((support/'indices/general_rank_59.json').read_text());assert len(g)==59 and len({x['d'] for x in g})==59 and all(x['sha256'] in objects for x in g)

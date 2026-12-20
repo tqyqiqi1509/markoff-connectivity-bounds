@@ -1,8 +1,8 @@
 {
   "status": "GITHUB_V3_1_REVIEW_CORRECTION_PUBLICATION",
   "layers": [
-    "01_五轮总材料",
-    "02_论文计算补充"
+    "01_archived_research_rounds",
+    "02_computational_supplement"
   ],
   "files": [
     {
@@ -16,457 +16,457 @@
       "sha256": "a0a7c91b51a952e93905d64214e0012a37fd1cf33f26d6d648b4ffa4b1841590"
     },
     {
-      "path": "01_五轮总材料/ARCHIVES.json",
-      "bytes": 11527,
-      "sha256": "45718ec04a131dd5e3486f1cac1e868132e24926a6daccbcc35a7f82ac64de31"
+      "path": "01_archived_research_rounds/ARCHIVES.json",
+      "bytes": 11532,
+      "sha256": "cf68f91dba3f9ceb0c2349a02b624d2969a724d0fde64b2ad6841e8ab9d522c4"
     },
     {
-      "path": "01_五轮总材料/README.md",
-      "bytes": 483,
-      "sha256": "e9a83cadf1711ab8d4ac56540f07b49b7d61eb9755ffc3ecfcbd1fc5523cbcf0"
+      "path": "01_archived_research_rounds/README.md",
+      "bytes": 717,
+      "sha256": "ae6b425a36f89e07a7d68bbaa365385c7e9b68bd636e4ce1c99b819beb860a0d"
     },
     {
-      "path": "01_五轮总材料/第1轮__Baragar_素数连通性research_bundle.zip",
+      "path": "01_archived_research_rounds/L1-R01-Baragar__research_bundle.zip",
       "bytes": 522986838,
       "sha256": "3727a909217a6920d372a2ad1131a2ed0f02f9c98513e7212e51c8d19b15d0a6"
     },
     {
-      "path": "01_五轮总材料/第2轮__Baragar_total_complete_20261101.zip",
+      "path": "01_archived_research_rounds/L1-R02-Baragar_total_complete_20261101.zip",
       "bytes": 949030195,
       "sha256": "ce49d4e0b278e0005b9ef7e903df5cace0e0c4d9921831138542e005e9afee59"
     },
     {
-      "path": "01_五轮总材料/第2轮__Baragar_total_recovery_index_20261101.zip",
+      "path": "01_archived_research_rounds/L1-R02-Baragar_total_recovery_index_20261101.zip",
       "bytes": 161627,
       "sha256": "8e1a2435629e9c0befda0aa9ad17edde93d7b58fb05bcca205c637b65fddf9a3"
     },
     {
-      "path": "01_五轮总材料/第3轮__Baragar_20261101_research.part02.zip",
+      "path": "01_archived_research_rounds/L1-R03-Baragar_20261101_research.part02.zip",
       "bytes": 371866907,
       "sha256": "b85608a8b72bb004485248914d4d37d6759570a7262afd45e98378bbc20c1d87"
     },
     {
-      "path": "01_五轮总材料/第3轮__Baragar_20261101_research.part03.zip",
+      "path": "01_archived_research_rounds/L1-R03-Baragar_20261101_research.part03.zip",
       "bytes": 383171127,
       "sha256": "bbc241170509fc30b223b32c6882108b405cc9c0f05adf2159cf3df027e6511e"
     },
     {
-      "path": "01_五轮总材料/第3轮__Baragar_20261101_research.part04.zip",
+      "path": "01_archived_research_rounds/L1-R03-Baragar_20261101_research.part04.zip",
       "bytes": 389464309,
       "sha256": "c472259fbc086a6233a6efef5a253aa7ec6037c1a4b53ffffa2402f2a7381fe1"
     },
     {
-      "path": "01_五轮总材料/第3轮__Baragar_20261101_research.part05.zip",
+      "path": "01_archived_research_rounds/L1-R03-Baragar_20261101_research.part05.zip",
       "bytes": 344014812,
       "sha256": "b72ecec56ad1f75b355806ffafe41a1453f65d466b8b54f13142bc57bbec2e47"
     },
     {
-      "path": "01_五轮总材料/第3轮__Baragar_20261101_research.part06.zip",
+      "path": "01_archived_research_rounds/L1-R03-Baragar_20261101_research.part06.zip",
       "bytes": 387812157,
       "sha256": "9f07dee50648cb227b36683820288dbb6f76fb33138f4fce61e59d88e0c7c5d3"
     },
     {
-      "path": "01_五轮总材料/第3轮__Baragar_20261101_research.part07.zip",
+      "path": "01_archived_research_rounds/L1-R03-Baragar_20261101_research.part07.zip",
       "bytes": 351824403,
       "sha256": "27f3132ddc73029d0c2643648e1bf372e9363f782f7764ff3d03916d6a0d57cd"
     },
     {
-      "path": "01_五轮总材料/第3轮__Baragar_20261101_research.part08.zip",
+      "path": "01_archived_research_rounds/L1-R03-Baragar_20261101_research.part08.zip",
       "bytes": 389358657,
       "sha256": "31dae1e12504f686a96897008091c7a9e570b28f42cf962438c9a3a57f505920"
     },
     {
-      "path": "01_五轮总材料/第3轮__Baragar_20261101_research.part09.zip",
+      "path": "01_archived_research_rounds/L1-R03-Baragar_20261101_research.part09.zip",
       "bytes": 377865622,
       "sha256": "6050737d0a698967c3075ded91254ec365c1efe0b7150d9991bf96cafc43a95b"
     },
     {
-      "path": "01_五轮总材料/第3轮__Baragar_20261101_research.part10.zip",
+      "path": "01_archived_research_rounds/L1-R03-Baragar_20261101_research.part10.zip",
       "bytes": 162230847,
       "sha256": "1214e4e5f795ac8ad5a1f57e352f4c198d886646e4ee4dd44a4934f96b5c4a11"
     },
     {
-      "path": "01_五轮总材料/第3轮__Baragar_20261101_research.zip",
+      "path": "01_archived_research_rounds/L1-R03-Baragar_20261101_research.zip",
       "bytes": 321148934,
       "sha256": "fc7a58bf1ccbe375b0189ce41a074215203878ce1a778b2039f3b434d1bbf636"
     },
     {
-      "path": "01_五轮总材料/第4轮__Baragar_20261102_research.part02.zip",
+      "path": "01_archived_research_rounds/L1-R04-Baragar_20261102_research.part02.zip",
       "bytes": 305854340,
       "sha256": "5472a2d9596a07a91e5d7f9e1200a756ece652da0a30eb63bffff61495217fe4"
     },
     {
-      "path": "01_五轮总材料/第4轮__Baragar_20261102_research.zip",
+      "path": "01_archived_research_rounds/L1-R04-Baragar_20261102_research.zip",
       "bytes": 305855415,
       "sha256": "b7d788ec8ed12e3519e158ae1ddfbeef9868cf08100612d2fd3af3d7f5e7ed6b"
     },
     {
-      "path": "01_五轮总材料/第5轮__Baragar_20261102_3hour_total.part01.zip",
+      "path": "01_archived_research_rounds/L1-R05-Baragar_20261102_3hour_total.part01.zip",
       "bytes": 386815109,
       "sha256": "f801abef1a3dbf07dd761941094db734b8097ba996fc04b13251bea11354c963"
     },
     {
-      "path": "01_五轮总材料/第5轮__Baragar_20261102_3hour_total.part02.zip",
+      "path": "01_archived_research_rounds/L1-R05-Baragar_20261102_3hour_total.part02.zip",
       "bytes": 386815074,
       "sha256": "fa0f3e526dade0a2537f378eecbdf179790ad3b224482d78321924f9781f80c2"
     },
     {
-      "path": "01_五轮总材料/第5轮__Baragar_20261102_3hour_total.part03.zip",
+      "path": "01_archived_research_rounds/L1-R05-Baragar_20261102_3hour_total.part03.zip",
       "bytes": 386779507,
       "sha256": "35cd5e0fe786f76badaa6b3434ca1e89d4de5267bb938d4c8e0ba06ba2a4c82b"
     },
     {
-      "path": "01_五轮总材料/第5轮__Baragar_20261102_3hour_total.part04.zip",
+      "path": "01_archived_research_rounds/L1-R05-Baragar_20261102_3hour_total.part04.zip",
       "bytes": 386773727,
       "sha256": "8924f4758a398253ce1bdac7b0bbde1b5e33366b6e1c9f8ab59e2b4e816ad9a6"
     },
     {
-      "path": "01_五轮总材料/第5轮__Baragar_20261102_3hour_total.part05.zip",
+      "path": "01_archived_research_rounds/L1-R05-Baragar_20261102_3hour_total.part05.zip",
       "bytes": 385241541,
       "sha256": "8a365a1011267d3c8dd163e42bb5d2cc8e585be947078e5467a8260af5c7bce5"
     },
     {
-      "path": "01_五轮总材料/第5轮__Baragar_20261102_3hour_total.part06.zip",
+      "path": "01_archived_research_rounds/L1-R05-Baragar_20261102_3hour_total.part06.zip",
       "bytes": 33188077,
       "sha256": "32bdcc1d434a2c4c836189a734b3a5267afc64ebf86b26b076db2de7956253a4"
     },
     {
-      "path": "02_论文计算补充/certificates/CASE101_RECONNECTION.json",
+      "path": "02_computational_supplement/certificates/CASE101_RECONNECTION.json",
       "bytes": 4215,
       "sha256": "9a13f031040cd94f78663557ea844008718ca2b987758073a9d1d6c243768424"
     },
     {
-      "path": "02_论文计算补充/certificates/ENDPOINT.json",
+      "path": "02_computational_supplement/certificates/ENDPOINT.json",
       "bytes": 34869,
       "sha256": "a866b3abb891fc40bc8a48aba017d248c3df177814c891fb479c023ace844076"
     },
     {
-      "path": "02_论文计算补充/certificates/EULER_CONSTANTS.json",
+      "path": "02_computational_supplement/certificates/EULER_CONSTANTS.json",
       "bytes": 64575,
       "sha256": "3075ba4ba4fbfbf68d4f6368d11618518fc61b5f98a5d492ac2c81f4a79e36a9"
     },
     {
-      "path": "02_论文计算补充/certificates/FINITE_BASE_FRESH.json",
+      "path": "02_computational_supplement/certificates/FINITE_BASE_FRESH.json",
       "bytes": 55991,
       "sha256": "fa89191640eda005cddbf7da548fa5a2cc0a2417b65760eb628b02589ba6fe27"
     },
     {
-      "path": "02_论文计算补充/certificates/FINITE_BASE_JOIN_FRESH.json",
+      "path": "02_computational_supplement/certificates/FINITE_BASE_JOIN_FRESH.json",
       "bytes": 55991,
       "sha256": "2021cfa62003c3713b45e542e984a91f1a30431b2880d535a60da443f20e753c"
     },
     {
-      "path": "02_论文计算补充/certificates/FINITE_LATEST_FRESH.json",
+      "path": "02_computational_supplement/certificates/FINITE_LATEST_FRESH.json",
       "bytes": 14209,
       "sha256": "097f1980c75cefdf708f87838c4435adbdd49afb2efa1cf794baec9b07dbb46b"
     },
     {
-      "path": "02_论文计算补充/certificates/FRACTIONAL_MOMENT.json",
+      "path": "02_computational_supplement/certificates/FRACTIONAL_MOMENT.json",
       "bytes": 23568,
       "sha256": "6e26c124785f9e3cb8b3986be306c9176e66d5e82f05beaee593f4cf9f209c3a"
     },
     {
-      "path": "02_论文计算补充/certificates/FREQUENCY_ENVELOPE.json",
+      "path": "02_computational_supplement/certificates/FREQUENCY_ENVELOPE.json",
       "bytes": 1917471,
       "sha256": "5d7f8bb3798df276e276478731fbf8ae16f0a4b69c7d9b11ca9b1195e5cfb928"
     },
     {
-      "path": "02_论文计算补充/certificates/Q2_WINDOWS.json",
+      "path": "02_computational_supplement/certificates/Q2_WINDOWS.json",
       "bytes": 39520,
       "sha256": "16dd19e68d8a8022a11885aa1e79234c917584773c293ccf82687115fbcf2718"
     },
     {
-      "path": "02_论文计算补充/certificates/RANK_ROW_RECOVERY_FRESH.json",
+      "path": "02_computational_supplement/certificates/RANK_ROW_RECOVERY_FRESH.json",
       "bytes": 18003,
       "sha256": "41d1c3a7b0e74ce9bdf1d18259fae9c3af5801dddd074ec30005320274ef5a01"
     },
     {
-      "path": "02_论文计算补充/certificates/REVIEW_DEPENDENCIES_FRESH.json",
+      "path": "02_computational_supplement/certificates/REVIEW_DEPENDENCIES_FRESH.json",
       "bytes": 1221,
       "sha256": "52801b5ca35391e0f1827d5eee4bd37e419f8c4cf135b74947fc9709b2f62499"
     },
     {
-      "path": "02_论文计算补充/certificates/ROW_RECOVERY_SMALL_AND_JOIN.json",
+      "path": "02_computational_supplement/certificates/ROW_RECOVERY_SMALL_AND_JOIN.json",
       "bytes": 630,
       "sha256": "b55e220b3d719792e12e4742ca5d5dd8fbaa2c5b1ce518163dea8f57575e7ce4"
     },
     {
-      "path": "02_论文计算补充/certificates/SELECTED_MOMENT.json",
+      "path": "02_computational_supplement/certificates/SELECTED_MOMENT.json",
       "bytes": 322,
       "sha256": "c04d85180a4720e273e451cffb5134c77cb092a3a4ca32b861429ea9dfa3a08a"
     },
     {
-      "path": "02_论文计算补充/certificates/SMALL_GRAPHS.csv",
+      "path": "02_computational_supplement/certificates/SMALL_GRAPHS.csv",
       "bytes": 3849,
       "sha256": "474da57b908c044a18bb8da0ec03b8422b4de33bf4c17c26b5167344c34439d9"
     },
     {
-      "path": "02_论文计算补充/data/paper-data-01.zip",
+      "path": "02_computational_supplement/data/paper-data-01.zip",
       "bytes": 602036559,
       "sha256": "ff7ea0060604331c2dab038952b7c6a64eae9e165b4b464ae3beec21aea2bcd6"
     },
     {
-      "path": "02_论文计算补充/data/paper-data-02.zip",
+      "path": "02_computational_supplement/data/paper-data-02.zip",
       "bytes": 577646751,
       "sha256": "ed5967b530317cb9b1bf2e2d93c33c9f98f25f32e03a803939c30c7ddd60d5fd"
     },
     {
-      "path": "02_论文计算补充/data/paper-data-03.zip",
+      "path": "02_computational_supplement/data/paper-data-03.zip",
       "bytes": 577298802,
       "sha256": "bfefa88e49474148cdc4753922d148bd7a6080fa45dc1d9ea44931b6c8ff5a72"
     },
     {
-      "path": "02_论文计算补充/data/paper-data-04.zip",
+      "path": "02_computational_supplement/data/paper-data-04.zip",
       "bytes": 591290997,
       "sha256": "084c2771ef8b404d2efa56d06c0c9eefb83b823691499eb8a9fde64f62eaa11a"
     },
     {
-      "path": "02_论文计算补充/data/paper-data-05.zip",
+      "path": "02_computational_supplement/data/paper-data-05.zip",
       "bytes": 557909053,
       "sha256": "e7aa1efd55ee7db55d718826ac77524289367b420ad4674f889ba680e822ba73"
     },
     {
-      "path": "02_论文计算补充/data/paper-data-06.zip",
+      "path": "02_computational_supplement/data/paper-data-06.zip",
       "bytes": 556871841,
       "sha256": "fe9d48f86b404d41adfae63f15ee55b3ae2c43a43a67ac51745ad59b9ea60165"
     },
     {
-      "path": "02_论文计算补充/data/paper-data-07-review-fixes.zip",
+      "path": "02_computational_supplement/data/paper-data-07-review-fixes.zip",
       "bytes": 176949351,
       "sha256": "c4179a40f33a7475e48e1eb42cd9704ec5f3131ff23899346aaa41e6fcf086e5"
     },
     {
-      "path": "02_论文计算补充/DATA_VOLUMES.json",
+      "path": "02_computational_supplement/DATA_VOLUMES.json",
       "bytes": 1718,
       "sha256": "53877e7dc9595eddd725988e7eb5b5261ffda33655bcc4b9d8e0692f323e3bb2"
     },
     {
-      "path": "02_论文计算补充/DEPENDENCY_RECOVERY.md",
+      "path": "02_computational_supplement/DEPENDENCY_RECOVERY.md",
       "bytes": 2195,
       "sha256": "92df30bdd0a2a3993f4b1ecc7434ad4bc377612cab56e40cf002e63d698a5851"
     },
     {
-      "path": "02_论文计算补充/indices/finite_intervals.json",
+      "path": "02_computational_supplement/indices/finite_intervals.json",
       "bytes": 2043,
       "sha256": "d4cb9884448232bea541c297b3f51dccf469b9647f8642753caf1aff4f522859"
     },
     {
-      "path": "02_论文计算补充/indices/general_rank_59.json",
+      "path": "02_computational_supplement/indices/general_rank_59.json",
       "bytes": 16288,
       "sha256": "87226292ee686a5141a117e1d7ee8d7fc59fff3d59cffdbe06b6257568bae75d"
     },
     {
-      "path": "02_论文计算补充/indices/general_rank_inputs.json",
+      "path": "02_computational_supplement/indices/general_rank_inputs.json",
       "bytes": 15788,
       "sha256": "0bbd588de09b834b5c01c7f82560daf27c4dbd0d66b230e90582764c9e488b4e"
     },
     {
-      "path": "02_论文计算补充/indices/mixed_rules.json",
+      "path": "02_computational_supplement/indices/mixed_rules.json",
       "bytes": 53516,
       "sha256": "bf8d028dd7bb6ea3f9ba88465c4bfb4d91ccb666b68e9f713b50ed9dc7fcf3ad"
     },
     {
-      "path": "02_论文计算补充/indices/POINTWISE_BATCHES.json",
+      "path": "02_computational_supplement/indices/POINTWISE_BATCHES.json",
       "bytes": 18724,
       "sha256": "b7e12a792bf0efeb27f58ccdf2238dd87491c179e13d8209a33fb00f5e4b4f3f"
     },
     {
-      "path": "02_论文计算补充/indices/RECOVERED_RANK_ROWS.json",
+      "path": "02_computational_supplement/indices/RECOVERED_RANK_ROWS.json",
       "bytes": 26502,
       "sha256": "47bbb90cddc72387936fd027cc2330fc13d8d5daf08d16dfeecdb8287a0f3db2"
     },
     {
-      "path": "02_论文计算补充/indices/REVIEW_DEPENDENCIES.json",
+      "path": "02_computational_supplement/indices/REVIEW_DEPENDENCIES.json",
       "bytes": 33616,
       "sha256": "6547ee7e1524156d848cdcf6745d07fd46fb34c0ee4010624c14380e2c4312e0"
     },
     {
-      "path": "02_论文计算补充/indices/REVIEW_RECOVERY_PROVENANCE.json",
-      "bytes": 19099,
-      "sha256": "8f8ee5e515b969a5605a08f075267f64f0480385e15a060f30e9d523c7fc2606"
+      "path": "02_computational_supplement/indices/REVIEW_RECOVERY_PROVENANCE.json",
+      "bytes": 18721,
+      "sha256": "d16d26ead8655cdf80b9aeec1faecab53c4a7411844abb4be1b9bb58d4ea815e"
     },
     {
-      "path": "02_论文计算补充/indices/small_graphs.csv",
+      "path": "02_computational_supplement/indices/small_graphs.csv",
       "bytes": 4061,
       "sha256": "5d83c07b28234eb734160610c23572fefa6840d170517ab7826512c4a59553b6"
     },
     {
-      "path": "02_论文计算补充/INPUTS.json",
+      "path": "02_computational_supplement/INPUTS.json",
       "bytes": 1604295,
       "sha256": "10bc9c09dbbda4ea13a64d7c5bb45eaae7677afe6b1bb4e55794cbf8c5ef4c15"
     },
     {
-      "path": "02_论文计算补充/OBJECTS.json",
+      "path": "02_computational_supplement/OBJECTS.json",
       "bytes": 947164,
       "sha256": "740a1aad9e24b3fac53a2b0eec9f1183f1bbd36bf48a7d141da6a8a25a01db15"
     },
     {
-      "path": "02_论文计算补充/RANK_ROW_RECOVERY.md",
-      "bytes": 4240,
-      "sha256": "880f6518775e35716b14bdbd0d302c22e515a901d54d433425cdec7cf88b3984"
+      "path": "02_computational_supplement/RANK_ROW_RECOVERY.md",
+      "bytes": 4246,
+      "sha256": "9f5e41f824f67eacb83af2ccac028ee6ec7380bd720d0b952c8f2d03fc9db644"
     },
     {
-      "path": "02_论文计算补充/README.md",
+      "path": "02_computational_supplement/README.md",
       "bytes": 2560,
       "sha256": "332108374e56987d247f8c9cbe9f8d822a21ff5e6640d6ee586db2e982a23063"
     },
     {
-      "path": "02_论文计算补充/REPRODUCE.md",
+      "path": "02_computational_supplement/REPRODUCE.md",
       "bytes": 4410,
       "sha256": "c6ccef87992ebda2cf7cd5b3e37e3787b355635bba74e51234fea9211bb1dffd"
     },
     {
-      "path": "02_论文计算补充/requirements.txt",
+      "path": "02_computational_supplement/requirements.txt",
       "bytes": 21,
       "sha256": "57c5a4c9c353d7eda5c017f72cefc0aaa4f410fc9198ae4d6115f3a6b376fc83"
     },
     {
-      "path": "02_论文计算补充/REVIEW_FIXES.md",
+      "path": "02_computational_supplement/REVIEW_FIXES.md",
       "bytes": 3967,
       "sha256": "18759e532e53a38a42e36e9b879f86e0d17356bd19c70fde31729edfec90af11"
     },
     {
-      "path": "02_论文计算补充/THEOREM_INPUTS.json",
+      "path": "02_computational_supplement/THEOREM_INPUTS.json",
       "bytes": 3846,
       "sha256": "7a83944cc04584199a8a506ce1bc554c19cbd7be17390666d3ce8ac4d7228d0c"
     },
     {
-      "path": "02_论文计算补充/TOOL_PROVENANCE.json",
+      "path": "02_computational_supplement/TOOL_PROVENANCE.json",
       "bytes": 3907,
       "sha256": "83cb53c6d2610388b83959f02f6854fc768d5833808523e3841f2a178bb152ba"
     },
     {
-      "path": "02_论文计算补充/tools/bandlimited_kernel_cells.json",
+      "path": "02_computational_supplement/tools/bandlimited_kernel_cells.json",
       "bytes": 3537416,
       "sha256": "7ae1db46dd0e2c910a80cf2eaab20d5c670b3da22ff1df40128f9ed0d1d50985"
     },
     {
-      "path": "02_论文计算补充/tools/BANDWIDTH_KERNEL_INPUTS.json",
+      "path": "02_computational_supplement/tools/BANDWIDTH_KERNEL_INPUTS.json",
       "bytes": 182,
       "sha256": "b104bf283939f0bb6ff8627371a2278acf5b0cd446c9c61f421df8901584d026"
     },
     {
-      "path": "02_论文计算补充/tools/case101.py",
+      "path": "02_computational_supplement/tools/case101.py",
       "bytes": 2855,
       "sha256": "baf6505c20a3ac1a6b8602adcb0a1a00bb548348d891bbcf15d0ca53aad381fb"
     },
     {
-      "path": "02_论文计算补充/tools/certify_local_fourth.py",
+      "path": "02_computational_supplement/tools/certify_local_fourth.py",
       "bytes": 3939,
       "sha256": "381ea8ae694e908dfd4f0d8b8807ad2f0aeef1d70b25ea886396becc1266d43a"
     },
     {
-      "path": "02_论文计算补充/tools/check_finite.py",
+      "path": "02_computational_supplement/tools/check_finite.py",
       "bytes": 4131,
       "sha256": "f4c6b927c0648ca9be075841a6ad36e4ac8591d25d76aa5ef605e8d14bd14315"
     },
     {
-      "path": "02_论文计算补充/tools/check_upload.py",
-      "bytes": 3217,
-      "sha256": "e3f20dba0b256ec97438a24a60d0b17f80cc6b66741d53971296531d1f22a3e5"
+      "path": "02_computational_supplement/tools/check_upload.py",
+      "bytes": 3232,
+      "sha256": "db243f0c06d5a5794e09ad4d95df9ce5ada5179927b5ad4ea77c1e6c72234787"
     },
     {
-      "path": "02_论文计算补充/tools/EDGEWORTH_TRACE_CERTIFICATE.json",
+      "path": "02_computational_supplement/tools/EDGEWORTH_TRACE_CERTIFICATE.json",
       "bytes": 14129697,
       "sha256": "b9b4cee6da64e113e3ace511ea7e4bcbc80022c997becc93581d3caf6239a33a"
     },
     {
-      "path": "02_论文计算补充/tools/endpoint.py",
+      "path": "02_computational_supplement/tools/endpoint.py",
       "bytes": 8518,
       "sha256": "daec229841d2675178cf5116d7923f50664846498ecc9b890d52d73808cd1708"
     },
     {
-      "path": "02_论文计算补充/tools/euler_constants.py",
+      "path": "02_computational_supplement/tools/euler_constants.py",
       "bytes": 2328,
       "sha256": "37822667ccca819993edd6348f5b3586880ad5009c00be9879da1b19bd17c339"
     },
     {
-      "path": "02_论文计算补充/tools/exact_arithmetic.py",
+      "path": "02_computational_supplement/tools/exact_arithmetic.py",
       "bytes": 4528,
       "sha256": "43400cd470b51929d9ec37797cdd1f148b66463c22d82259f6e4027958670039"
     },
     {
-      "path": "02_论文计算补充/tools/finite_latest.py",
+      "path": "02_computational_supplement/tools/finite_latest.py",
       "bytes": 14501,
       "sha256": "417a4a9983eba5169905a142cad96fd6d9a02d50c4d7fbaabd3165df064d59ce"
     },
     {
-      "path": "02_论文计算补充/tools/finite_review_portable.py",
+      "path": "02_computational_supplement/tools/finite_review_portable.py",
       "bytes": 20639,
       "sha256": "ab45d4e93877be527d18a273f165b78438cb6c9887287b4ff3937b5a7ae0786b"
     },
     {
-      "path": "02_论文计算补充/tools/fractional_moment.py",
+      "path": "02_computational_supplement/tools/fractional_moment.py",
       "bytes": 4365,
       "sha256": "a0505447ad44dc4536b262331d7b707832495ca2af75e7cf53c61d698da942ac"
     },
     {
-      "path": "02_论文计算补充/tools/frequency_envelope.py",
+      "path": "02_computational_supplement/tools/frequency_envelope.py",
       "bytes": 4303,
       "sha256": "9a2461964c54703a98156e51f1e123e66922737b40667ac3f544879b06d34095"
     },
     {
-      "path": "02_论文计算补充/tools/kernel_cells.py",
+      "path": "02_computational_supplement/tools/kernel_cells.py",
       "bytes": 2040,
       "sha256": "3ce46cb40a348dbac754a4a8e88d0062a15eacbabc1a011d5886de81fa5f7123"
     },
     {
-      "path": "02_论文计算补充/tools/LOCAL_FOURTH_CERTIFICATE.json",
+      "path": "02_computational_supplement/tools/LOCAL_FOURTH_CERTIFICATE.json",
       "bytes": 3141837,
       "sha256": "2924fc62a524a939806339ac23df553afac0e76d2b435306f4dc8ab321e4ff16"
     },
     {
-      "path": "02_论文计算补充/tools/materialize.py",
+      "path": "02_computational_supplement/tools/materialize.py",
       "bytes": 1026,
       "sha256": "eb59babbdaf91c7a5f8032bdf1d92c09f56e077869b5aae5362bd2341de49c8b"
     },
     {
-      "path": "02_论文计算补充/tools/prepare_data.py",
+      "path": "02_computational_supplement/tools/prepare_data.py",
       "bytes": 1124,
       "sha256": "9636f03e0dedbc3be8279e46e3cde9a09e99c3180502dd4ffa0a71f1d0073712"
     },
     {
-      "path": "02_论文计算补充/tools/q2_windows.py",
+      "path": "02_computational_supplement/tools/q2_windows.py",
       "bytes": 5655,
       "sha256": "b12ffcd132f0720bec538d0528aa4b93cf3d27a6850487105df631ce25e3643e"
     },
     {
-      "path": "02_论文计算补充/tools/recover_rank_rows.py",
+      "path": "02_computational_supplement/tools/recover_rank_rows.py",
       "bytes": 9721,
       "sha256": "0df78ebc2cc5386ec834f2932343acc6ec74b148fc9814d52affa94aec712ee5"
     },
     {
-      "path": "02_论文计算补充/tools/replay_review_fixes.py",
+      "path": "02_computational_supplement/tools/replay_review_fixes.py",
       "bytes": 4718,
       "sha256": "7b50165c552d4a9ea345a0fdb83de3f9221ac36181b38ea9f4edd2e901325c1d"
     },
     {
-      "path": "02_论文计算补充/tools/resource/RATIONAL_RESOURCE_REVIEW.json",
+      "path": "02_computational_supplement/tools/resource/RATIONAL_RESOURCE_REVIEW.json",
       "bytes": 186816,
       "sha256": "409d5c999c3eef1d024f2442073292f4465111f7b943b3d5bef735ebb3fdc2a8"
     },
     {
-      "path": "02_论文计算补充/tools/resource/RESOURCE_CERTIFICATE.json",
+      "path": "02_computational_supplement/tools/resource/RESOURCE_CERTIFICATE.json",
       "bytes": 335615,
       "sha256": "87bf088cf363836d3bffcbcd96a522b373577aae3fd50ebe7ca3517b530d8878"
     },
     {
-      "path": "02_论文计算补充/tools/resource/verify_resource_rational.py",
+      "path": "02_computational_supplement/tools/resource/verify_resource_rational.py",
       "bytes": 4991,
       "sha256": "73fa82f5dc8ee1863659d66a95ba68243fb9d525a755d44d9709e42587bb0d3d"
     },
     {
-      "path": "02_论文计算补充/tools/signed_trace.py",
+      "path": "02_computational_supplement/tools/signed_trace.py",
       "bytes": 6520,
       "sha256": "647619e08480d5bcbecbb0aed2fda0cd1afb6b316ec1ef6d21fc2a9a74c6e48e"
     },
     {
-      "path": "02_论文计算补充/tools/small_graphs.cpp",
+      "path": "02_computational_supplement/tools/small_graphs.cpp",
       "bytes": 1832,
       "sha256": "3a25c16dde0adf2f09a4c9fd58c0ae578bc573d5d392dfd74d850f5f8a15f2bd"
     },
     {
-      "path": "02_论文计算补充/tools/verify_selected_moment_independent.py",
+      "path": "02_computational_supplement/tools/verify_selected_moment_independent.py",
       "bytes": 3684,
       "sha256": "ec21dce0d2d29a887eb7c6bfb9110e1358ace64d28e42e43452fe15f91df9ef5"
     },
@@ -482,20 +482,20 @@
     },
     {
       "path": "README.md",
-      "bytes": 2761,
-      "sha256": "9d099c607f9ef065d6cf42b70f51641e5be77bf9e53b9a47c062b4d031e1d753"
+      "bytes": 2756,
+      "sha256": "d0521eb01e2d26f29959627b299db0fabe550ade56a639121f59858948886143"
     },
     {
       "path": "RELEASE_ASSETS.json",
-      "bytes": 11519,
-      "sha256": "68eed5769acb46fc191c211fa26d0c62c0cbac8d95d58359136a049758cc1188"
+      "bytes": 11491,
+      "sha256": "dd4fd462a79ffbed70c0f583ec6c14ef41ee39dd7137879c689615f8465ac3f4"
     }
   ],
   "manuscript_pdf_sha256": "f3d660f43318b2288cea38bfa20a18cddae7abebf1f63a13a90527c8709e1a28",
   "data_objects": 4980,
   "data_volumes": 7,
   "historical_archives": 21,
-  "total_upload_bytes": 11194741069,
+  "total_upload_bytes": 11194740918,
   "manifest_itself_is_included_without_recursive_self_hash": true,
   "total_upload_file_count": 98,
   "source_packet_upload_manifest_sha256": "2796ea0fb1999aab61afc2caaab68818d260357e19d56df10f4b0d558417ab15"
